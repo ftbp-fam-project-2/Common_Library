@@ -6,6 +6,7 @@ MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Documentation", "Documentation", "{4F29A0BC-B3C5-4294-95D0-10CC914FCD99}"
 	ProjectSection(SolutionItems) = preProject
 		README.md = README.md
+		..\..\..\..\..\Users\digit\OneDrive\Documents\RFIDUH7-PRO.pdf = ..\..\..\..\..\Users\digit\OneDrive\Documents\RFIDUH7-PRO.pdf
 	EndProjectSection
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Flutter", "Flutter", "{1400E96B-4EB7-4556-BD8A-60EF15AA6AE5}"
